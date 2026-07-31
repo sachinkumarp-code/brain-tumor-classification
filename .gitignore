@@ -1,0 +1,4 @@
+data/
+archive.zip
+*.pth
+.DS_Store
