@@ -11,7 +11,7 @@ if uploaded_file is not None:
     if st.button ("Run Diagonsis"):
         bytes = uploaded_file.getvalue()
         payload = {"file": bytes}
-        response = requests.post(url="http://127.0.0.1:8000/predict", files=payload)
+        response = requests.post(url="http://backend:8000/predict", files=payload)
         result = response.json()
         st.success(f"Diagnosis: {result['Prediction']}")
 
