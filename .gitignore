@@ -1,3 +1,17 @@
+# Large model weights
+models/*.pth
+*.pth
+
+# Security keys & environment variables
+*.pem
+.env
+
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Datasets and Zip files
 data/
 archive.zip
 *.pth
